@@ -1,0 +1,7 @@
+GESTIÓN COMERCIAL
+1. Extrae todo el ZIP en una carpeta.
+2. Abre index.html con Chrome o Edge (doble clic).
+3. Necesitas Internet para cargar sql.js 1.11.0 y su WASM desde jsDelivr.
+4. Crea proveedores y clientes antes de productos y ventas.
+Los datos empiezan vacíos y se guardan en IndexedDB del navegador. Usa una sola pestaña a la vez. No muevas la carpeta sin exportar antes una copia: el almacenamiento de file:// depende del navegador, perfil y ruta. No uses navegación privada. Exporta copias periódicamente; borrar datos del navegador puede eliminar la base. Restaurar sustituye los datos actuales.
+Las ventas no descuentan stock automáticamente: el SQL original no define esa regla. Los importes se muestran con dos decimales sin asumir moneda. Las fechas son locales sin zona horaria. SQLite usa INTEGER PRIMARY KEY AUTOINCREMENT y TEXT para fechas; los controles de precisión y tipo reproducen las restricciones numéricas. No hay tablas de negocio adicionales (SQLite mantiene internamente sqlite_sequence).
